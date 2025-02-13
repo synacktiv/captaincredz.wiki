@@ -20,7 +20,7 @@ Installing CaptainCredz on your system is as easy as:
 ```
 $ pip install --break git+https://github.com/synacktiv/captaincredz
 # OR
-$ pipx install git+[<path_to_captaincredz_repo>](https://github.com/synacktiv/captaincredz)
+$ pipx install git+https://github.com/synacktiv/captaincredz
 # OR
 $ pipx install "captaincredz[progressbar] @ git+https://github.com/synacktiv/captaincredz"
 ```
